@@ -1,3 +1,5 @@
 app:
   cors:
     allowed-origins: https://isaqb.agile-dev.de
+server:
+  port: 9095

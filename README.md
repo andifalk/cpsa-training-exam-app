@@ -1,6 +1,6 @@
 # CPSA-F Training Exam App
 
-Dieses repository beinhaltet eine interaktive Trainings-Webanwendung für die iSAQB CPSA-F Beispielprüfung mit folgenden Features:
+Dieses Repository beinhaltet eine interaktive Trainings-Webanwendung für die iSAQB CPSA-F Beispielprüfung mit folgenden Features:
 - Separate Teilnehmer-Sessions zur Beantwortung der Prüfungsfragen und Rückmeldung über die korrekten Antworten
 - Trainer-Cockpit zur Steuerung der aktuellen Prüfungsfrage, Auswertungen aller Antworten der Teilnehmer und Offenlegung der richtigen Antwort(en)
 - Technisch besteht die Anwendung aus einem Angular Frontend und einem Spring Boot Kotlin Backend, beide kommunizieren über eine REST API und WebSocket-Events
@@ -8,7 +8,7 @@ Dieses repository beinhaltet eine interaktive Trainings-Webanwendung für die iS
 ## Projektstruktur
 
 ```text
-backend/   Spring Boot 4.0.6, Kotlin 2.3.20, Maven, Spring Security, WebSocket/STOMP
+backend/   Spring Boot 4, Kotlin 2.3, Maven, Spring Security, WebSocket/STOMP
 frontend/  Angular 21, TypeScript, ng2-charts/Chart.js
 nginx/     NGINX Reverse-Proxy-Konfiguration
 ```
