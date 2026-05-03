@@ -1,0 +1,33 @@
+<section class="hero">
+  <h1>Trainer Cockpit</h1>
+  <p>Fragen freischalten, Abgaben zählen, Ergebnisdiagramm anzeigen und richtige Antworten hervorheben.</p>
+</section>
+
+<div class="card row">
+  <button (click)="reset()">Reset</button>
+  <button (click)="openFirst()">Frage 1 öffnen</button>
+  <button (click)="next()">Nächste Frage</button>
+  <button class="secondary" (click)="showResults()">Ergebnis anzeigen</button>
+  <button class="warn" (click)="reveal()">Richtige Antwort markieren</button>
+  <span class="pill">Phase: {{state?.phase || '—'}}</span>
+  <span class="pill">Abgaben: {{state?.submitted || 0}} / {{state?.users || 0}}</span>
+</div>
+
+<p class="error" *ngIf="error">{{error}}</p>
+
+<div class="card" *ngIf="current">
+  <h2>Frage {{current.number}}: {{current.text}}</h2>
+  <ol type="a">
+    <li *ngFor="let o of current.options">{{o.text}}</li>
+  </ol>
+</div>
+
+<div class="card" *ngIf="distribution">
+  <h2>Antwortverteilung Frage {{distribution.questionNumber}}</h2>
+  <canvas baseChart [data]="chartData" [options]="chartOptions" type="bar"></canvas>
+  <ul>
+    <li *ngFor="let b of distribution.buckets">
+      <strong [style.background]="b.correct?'#bbf7d0':'transparent'">{{b.label}}</strong>: {{b.count}}
+    </li>
+  </ul>
+</div>

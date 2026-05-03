@@ -1,0 +1,895 @@
+questions:
+- number: 1
+  id: Q-20-04-01
+  type: A
+  points: 1
+  pick: 1
+  text: Wie viele Definitionen des Begriffes "Softwarearchitektur" gibt es?
+  options:
+  - id: a
+    text: Genau eine für alle Arten von Systemen.
+  - id: b
+    text: Eine für jede Art von Softwaresystem (z. B. eingebettet, Echtzeit, Entscheidungsunterstützung,
+      Web, Batch, …).
+  - id: c
+    text: Ein Dutzend oder mehr unterschiedliche Definitionen.
+  correct:
+  - c
+- number: 2
+  id: Q-20-04-02
+  type: P
+  points: 1
+  pick: 3
+  text: Welche der folgenden Aspekte werden durch den Begriff "Softwarearchitektur"
+    abgedeckt?
+  options:
+  - id: a
+    text: Komponenten
+  - id: b
+    text: Querschnittskonzepte
+  - id: c
+    text: (interne und externe) Schnittstellen
+  - id: d
+    text: Programmierkonventionen (coding conventions)
+  - id: e
+    text: Hardware-Sizing
+  correct:
+  - a
+  - b
+  - c
+- number: 3
+  id: Q-17-13-01
+  type: P
+  points: 2
+  pick: 4
+  text: Welche VIER der folgenden Aussagen zu (Querschnitts-) Konzepten sind am zutreffendsten?
+  options:
+  - id: a
+    text: Durch die einheitliche Verwendung von Konzepten wird die Kopplung zwischen
+      Bausteinen verringert.
+  - id: b
+    text: Durch die Definition von geeigneten Konzepten wird die Mustertreue der Architektur
+      sichergestellt.
+  - id: c
+    text: Eine einheitliche Ausnahmebehandlung (Exception Handling) kann man gut erreichen,
+      indem die Architekt:innen mit den Entwickler:innen vor der Implementierung ein
+      geeignetes Konzept vereinbaren.
+  - id: d
+    text: Für jedes Qualitätsziel sollte es ein explizit dokumentiertes Konzept geben.
+  - id: e
+    text: Konzepte sind ein Mittel zur Erhöhung der Konsistenz.
+  - id: f
+    text: Ein Konzept kann Einschränkungen für die Umsetzung vieler Bausteine definieren.
+  - id: g
+    text: Ein Konzept kann durch einen einzigen Baustein umgesetzt werden.
+  correct:
+  - c
+  - e
+  - f
+  - g
+- number: 4
+  id: Q-17-13-02
+  type: K
+  points: 1
+  text: Bei Ihrem Projekt arbeiten drei Architekt:innen und sieben Entwickler:innen
+    an der Dokumentation der Softwarearchitektur. Welche Methoden eignen sich zur
+    Gewährleistung einer konsistenten und zweckmäßigen Dokumentation und welche nicht?
+  labels:
+  - Geeignet
+  - Nicht geeignet
+  options:
+  - id: a
+    text: Die/der leitende Architekt:in koordiniert die Erstellung der Dokumentation.
+  - id: b
+    text: Für die Dokumentation werden identische Vorlagen verwendet.
+  - id: c
+    text: Alle Teile der Dokumentation werden automatisch aus dem Quellcode extrahiert.
+  correct:
+    a: Geeignet
+    b: Geeignet
+    c: Nicht geeignet
+- number: 5
+  id: Q-17-13-03
+  type: P
+  points: 2
+  pick: 4
+  text: Welche der folgenden Techniken sind am besten zur Darstellung von Abläufen
+    oder Laufzeitverhalten geeignet?
+  options:
+  - id: a
+    text: Flussdiagramme
+  - id: b
+    text: Aktivitätsdiagramme
+  - id: c
+    text: Darstellung von Screenflows (Abfolge von Benutzerinteraktionen)
+  - id: d
+    text: Sequenzdiagramm
+  - id: e
+    text: Lineares Venn-Diagramm
+  - id: f
+    text: Nummerierte Liste aufeinanderfolgender Schritte
+  - id: g
+    text: Tabellarische Schnittstellenbeschreibung
+  - id: h
+    text: Klassendiagramme
+  correct:
+  - a
+  - b
+  - d
+  - f
+- number: 6
+  id: Q-17-13-04
+  type: P
+  points: 1
+  pick: 3
+  text: Welche der folgenden Grundsätze gelten für das Testen?
+  options:
+  - id: a
+    text: Im Allgemeinen ist es nicht möglich, sämtliche Fehler eines Systems zu finden.
+  - id: b
+    text: Bei Komponenten mit vielen bekannten vorherigen Fehlern sind die Chancen
+      für zusätzliche Fehler hoch.
+  - id: c
+    text: Durch ausreichendes Testen kann aufgezeigt werden, dass ein Programm fehlerfrei
+      ist.
+  - id: d
+    text: Durch Testen kann nur die Existenz von Fehlern aufgezeigt werden, nicht
+      jedoch ihre Abwesenheit.
+  - id: e
+    text: Die funktionale Programmierung erlaubt keine automatisierten Tests.
+  correct:
+  - a
+  - b
+  - d
+- number: 7
+  id: Q-17-13-05
+  type: K
+  points: 2
+  text: Welche der folgenden Aussagen zum Entwurfsprinzip "Information Hiding" sind
+    richtig und welche falsch?
+  labels:
+  - Richtig
+  - Falsch
+  options:
+  - id: a
+    text: Durch die Befolgung des Prinzips Information Hiding wird die Flexibilität
+      für Änderungen erhöht.
+  - id: b
+    text: Beim Information Hiding werden absichtlich Informationen vor Aufrufern oder
+      Konsumenten des Bausteins verborgen.
+  - id: c
+    text: Information Hiding erschwert das Bottom-Up Vorgehen.
+  - id: d
+    text: Information Hiding ist abgeleitet vom Ansatz der inkrementellen Verfeinerung
+      entlang des Kontrollflusses.
+  correct:
+    a: Richtig
+    b: Richtig
+    c: Falsch
+    d: Falsch
+- number: 8
+  id: Q-20-04-03
+  type: P
+  points: 1
+  pick: 2
+  text: Was sind die wichtigsten Ziele von Softwarearchitektur?
+  options:
+  - id: a
+    text: Verbesserung der Genauigkeit von Mustern in Struktur und Implementierung.
+  - id: b
+    text: Erreichung der Qualitätsanforderungen auf nachvollziehbare Weise.
+  - id: c
+    text: Ermöglichung von kosteneffizienten Integrations- und Abnahmetests des Systems.
+  - id: d
+    text: Ermöglichung eines grundlegenden Verständnisses der Strukturen und Konzepte
+      für das Entwicklungsteam und andere Beteiligte.
+  correct:
+  - b
+  - d
+- number: 9
+  id: Q-20-04-12
+  type: K
+  points: 1
+  text: Stellen Sie sich vor, Sie sind Softwarearchitekt:in für eine große und verteilte
+    Geschäftsanwendung im Banken- oder Versicherungsbereich. Welche Aussagen sind
+    richtig und welche falsch?
+  labels:
+  - Richtig
+  - Falsch
+  options:
+  - id: a
+    text: Die Architektur sollte so aufgebaut sein, dass häufig vorkommende Änderungen
+      an den entsprechenden Geschäftsprozessen ohne umfangreiche Umstrukturierungen
+      der Softwarearchitektur möglich sind.
+  - id: b
+    text: Erforderliche Produktqualitäten sollten Ihre architektonischen Entscheidungen
+      leiten.
+  - id: c
+    text: Die Softwarearchitektur kann völlig unabhängig von Hardware und Infrastruktur
+      entworfen werden.
+  correct:
+    a: Richtig
+    b: Richtig
+    c: Falsch
+- number: 10
+  id: Q-20-04-04
+  type: P
+  points: 1
+  pick: 3
+  text: Was sind Ihre wichtigsten Verantwortlichkeiten als Softwarearchitekt:in in
+    Bezug auf Anforderungen?
+  options:
+  - id: a
+    text: Unterstützung der Fachexpert:innen dabei, Qualitätsanforderungen konkret
+      und explizit zu formulieren.
+  - id: b
+    text: Hilfe bei der Identifizierung von neuen Geschäftsmöglichkeiten anhand Ihres
+      technischen Know-hows.
+  - id: c
+    text: Ablehnung von Anforderungen, die technische Risiken enthalten.
+  - id: d
+    text: Umformulierung aller Geschäftsanforderungen, so dass sie für Ihr Entwicklungsteam
+      verständlich sind.
+  - id: e
+    text: Überprüfung der Anforderungen auf technische Machbarkeit.
+  correct:
+  - a
+  - b
+  - e
+- number: 11
+  id: Q-20-04-07
+  type: P
+  points: 1
+  pick: 3
+  text: Sie sind als Architekt:in dafür zuständig, ein Altsystem entsprechend den
+    laufenden Betriebsanforderungen am Laufen zu halten. Was sind Ihre wichtigsten
+    Aufgaben?
+  options:
+  - id: a
+    text: Verhandlung des Wartungsbudgets für Ihr Team
+  - id: b
+    text: Sicherstellung einer aktuellen Dokumentation des ausgelieferten Systems
+  - id: c
+    text: Analyse der Auswirkungen von neuen Anforderungen auf das aktuelle System
+  - id: d
+    text: Ermunterung der Teammitglieder, neue Programmiersprachen zu lernen
+  - id: e
+    text: Ihren Vorgesetzten technologische Updates zusätzlich zu den Geschäftsanforderungen
+      vorschlagen
+  correct:
+  - b
+  - c
+  - e
+- number: 12
+  id: Q-21-05-01
+  type: K
+  points: 2
+  text: Welche der folgenden Aussagen zu Architekturentscheidungen sind wahr, welche
+    falsch?
+  labels:
+  - Wahr
+  - Falsch
+  options:
+  - id: a
+    text: Architekturentscheidungen müssen nie aufgeschrieben werden, da diese bereits
+      dem Entwicklungsteam bekannt sind.
+  - id: b
+    text: Architecture Decision Records helfen dabei, Entscheidungen in ihrem Kontext
+      nachzuvollziehen.
+  - id: c
+    text: Nachdem man sich für ein zentrales Framework entschieden hat, darf diese
+      Entscheidung nicht mehr geändert werden.
+  - id: d
+    text: Qualitätsanforderungen helfen maßgeblich bei Architekturentscheidungen.
+  correct:
+    a: Falsch
+    b: Wahr
+    c: Falsch
+    d: Wahr
+- number: 13
+  id: Q-20-04-09
+  type: K
+  points: 2
+  text: Geben Sie für jede der folgenden Aussagen an, ob sie richtig oder falsch ist.
+  labels:
+  - Richtig
+  - Falsch
+  options:
+  - id: a
+    text: Jede Iteration eines agilen Entwicklungsvorgehens kann Auswirkungen auf
+      architektonische Grundsatzentscheidungen haben.
+  - id: b
+    text: Der Gesamtaufwand für Architekturarbeit ist bei iterativen Projekten wesentlich
+      höher als bei Wasserfall-Projekten.
+  - id: c
+    text: Agile Projekte benötigen keine Architekturdokumente, da das Entwicklungsteam
+      in täglichen Standup-Meetings Entscheidungen kommuniziert.
+  - id: d
+    text: Wenn Ihr System aus einer Reihe von Microservices besteht, ist kein zentrales
+      Architekturdokument erforderlich, da jeder Service seine Technologien auswählen
+      kann.
+  correct:
+    a: Richtig
+    b: Falsch
+    c: Falsch
+    d: Falsch
+- number: 14
+  id: Q-20-04-10
+  type: K
+  points: 2
+  text: Geben Sie an, welche der folgenden Aussagen zu Projektzielen und Architekturzielen
+    richtig und welche falsch sind.
+  labels:
+  - Richtig
+  - Falsch
+  options:
+  - id: a
+    text: Projektziele können funktionale Anforderungen sowie Qualitätsanforderungen
+      umfassen.
+  - id: b
+    text: Architekturziele leiten sich von den Qualitätsanforderungen für das System
+      oder Produkt ab.
+  - id: c
+    text: Stakeholder aus dem Business sollten sich auf Geschäftsziele konzentrieren
+      und sich nicht mit Architekturzielen auseinandersetzen.
+  - id: d
+    text: Zur Vermeidung von Konflikten sollten Geschäfts- und Architekturziele einander
+      nicht überlappen.
+  correct:
+    a: Richtig
+    b: Richtig
+    c: Falsch
+    d: Falsch
+- number: 15
+  id: Q-20-04-11
+  type: P
+  points: 1
+  pick: 2
+  text: Was bedeutet die Regel "explizit, nicht implizit" für die Architekturarbeit?
+    Wählen Sie die passendsten Antworten aus.
+  options:
+  - id: a
+    text: Architekt:innen sollten rekursive Strukturen vermeiden und durch explizite
+      Schleifen ersetzen.
+  - id: b
+    text: Architekt:innen sollten die Annahmen, die zu Entscheidungen führen, explizit
+      machen.
+  - id: c
+    text: Architekt:innen sollten explizit auf Erläuterungen in natürlicher Sprache
+      für jeden Baustein bestehen.
+  - id: d
+    text: Architekt:innen sollten explizit auf schriftlichen oder zumindest mündlichen
+      Begründungen für Aufwandsschätzungen der Entwicklung von ihrem Team bestehen.
+  - id: e
+    text: Architekt:innen sollten die Voraussetzungen für ihre Entscheidungen explizit
+      darlegen.
+  correct:
+  - b
+  - e
+- number: 16
+  id: Q-20-04-32
+  type: P
+  points: 1
+  pick: 3
+  text: Es gibt zahlreiche Ansätze, die zu einer Softwarearchitektur führen. Welche
+    der folgenden Ansätze kommen in der Praxis am häufigsten vor?
+  options:
+  - id: a
+    text: User-Interface Driven Design
+  - id: b
+    text: Domain-driven Design
+  - id: c
+    text: Sichtenbasierte Architekturentwicklung
+  - id: d
+    text: Bottom-up Design
+  - id: e
+    text: Mehrheitsentscheid
+  correct:
+  - b
+  - c
+  - d
+- number: 17
+  id: Q-20-04-38
+  type: P
+  points: 1
+  pick: 3
+  text: Diverse Architekturentwicklungsmethoden schlagen einen sichtenbasierten Ansatz
+    vor. Welche der folgenden Sichten werden am häufigsten verwendet?
+  options:
+  - id: a
+    text: Physische Datenbanksicht
+  - id: b
+    text: Kontextsicht
+  - id: c
+    text: Bausteinsicht oder Komponentensicht
+  - id: d
+    text: Testbasierte Sicht
+  - id: e
+    text: Konfigurationssicht
+  - id: f
+    text: Laufzeitsicht
+  correct:
+  - b
+  - c
+  - f
+- number: 18
+  id: Q-20-04-22
+  type: P
+  points: 1
+  pick: 2
+  text: Sie dokumentieren einen Baustein einer Softwarearchitektur. Welche Informationen
+    sollten in seiner Black-Box-Beschreibung enthalten sein?
+  options:
+  - id: a
+    text: Öffentliche Schnittstellen.
+  - id: b
+    text: Verantwortlichkeiten des Bausteins.
+  - id: c
+    text: Interne Struktur des Bausteins.
+  - id: d
+    text: Spezifikation von Implementierungsdetails.
+  correct:
+  - a
+  - b
+- number: 19
+  id: Q-20-04-17
+  type: P
+  points: 1
+  pick: 2
+  text: Welche Voraussetzungen müssen vor der Entwicklung einer Softwarearchitektur
+    erfüllt sein? Wählen Sie die passendsten Antworten aus.
+  options:
+  - id: a
+    text: Die Anforderungsspezifikation für das System ist vollständig, detailliert
+      und konsistent.
+  - id: b
+    text: Die wichtigsten Qualitätsanforderungen an das System sind bekannt.
+  - id: c
+    text: Die organisatorischen Randbedingungen sind bekannt.
+  - id: d
+    text: Die Programmiersprache wurde ausgewählt.
+  - id: e
+    text: Die Hardware für das Entwicklungsteam ist verfügbar.
+  correct:
+  - b
+  - c
+- number: 20
+  id: Q-20-04-18
+  type: P
+  points: 1
+  pick: 3
+  text: Welche Faktoren können den Entwurf einer Softwarearchitektur beeinflussen?
+    Wählen Sie die passendsten Antworten aus.
+  options:
+  - id: a
+    text: Politische.
+  - id: b
+    text: Organisatorische.
+  - id: c
+    text: Technische.
+  - id: d
+    text: Virtuelle.
+  correct:
+  - a
+  - b
+  - c
+- number: 21
+  id: Q-20-04-19
+  type: A
+  points: 1
+  pick: 1
+  text: Welche der folgenden Eigenschaften lässt sich am ehesten durch eine Schichtenarchitektur
+    verbessern?
+  options:
+  - id: a
+    text: Laufzeiteffizienz (Performance).
+  - id: b
+    text: Flexibilität bei der Modifizierung oder Änderung des Systems.
+  - id: c
+    text: Flexibilität bei der Laufzeit (Konfigurierbarkeit).
+  - id: d
+    text: Nichtabstreitbarkeit.
+  correct:
+  - b
+- number: 22
+  id: Q-20-04-33
+  type: P
+  points: 1
+  pick: 2
+  text: Für welche Entwurfsprobleme bietet das Pipes & Filter Pattern Lösungsansätze?
+  options:
+  - id: a
+    text: Verwaltung von globalem Anwendungszustand
+  - id: b
+    text: Strukturierung von IT-Systemen, die Datenströme verarbeiten
+  - id: c
+    text: Entkopplung von Verarbeitungsschritten
+  - id: d
+    text: Entkopplung von zeitlichen Abhängigkeiten
+  correct:
+  - b
+  - c
+- number: 23
+  id: Q-20-04-20
+  type: A
+  points: 1
+  pick: 1
+  text: Welche Ziele versuchen Sie mit dem Dependency-Inversion-Prinzip zu erreichen?
+  options:
+  - id: a
+    text: Große Bausteine sollen nicht von kleinen Bausteinen abhängen.
+  - id: b
+    text: Komponenten sollen in der Lage sein, abhängige Komponenten leichter zu erstellen.
+  - id: c
+    text: Bausteine sollen nur über Abstraktionen voneinander abhängen.
+  correct:
+  - c
+- number: 24
+  id: Q-20-04-21
+  type: K
+  points: 2
+  text: Was sind die Eigenschaften von enger (hoher) bzw. loser (niedriger) Kopplung?
+  labels:
+  - enge Kopplung
+  - lose Kopplung
+  options:
+  - id: a
+    text: Bausteine können abhängige Bausteine direkt, d.h. ohne Umwege über Schnittstellen
+      oder Abstraktionen, aufrufen.
+  - id: b
+    text: Bausteine verwenden gemeinsame komplexe Datenstrukturen.
+  - id: c
+    text: Bausteine verwenden eine gemeinsame Tabelle (für Schreib- und Leseoperationen)
+      innerhalb einer relationalen Datenbank.
+  - id: d
+    text: Beim Baustein-Design haben Sie das Dependency-Inversion-Prinzip konsequent
+      umgesetzt.
+  correct:
+    a: enge Kopplung
+    b: enge Kopplung
+    c: enge Kopplung
+    d: lose Kopplung
+- number: 25
+  id: Q-20-04-14
+  type: P
+  points: 1
+  pick: 2
+  text: Welche Aussagen zum Don’t repeat yourself-Prinzip (DRY) treffen am ehesten
+    zu? Was könnte passieren, wenn Teile des Quellcodes oder der Konfiguration im
+    System mehrfach vorhanden sind?
+  options:
+  - id: a
+    text: DRY verringert die Sicherheit.
+  - id: b
+    text: Die strenge Einhaltung von DRY könnte zu höherer Kopplung führen.
+  - id: c
+    text: Die Komponenten des Systems mit redundantem Code können unabhängig voneinander
+      verbessert werden.
+  - id: d
+    text: Die Einhaltung von DRY führt zu einer Verringerung der Angriffsvektoren
+      in der IT-Sicherheit.
+  - id: e
+    text: Die Anwendung der Schichtenmuster ermöglicht eine konsistente Anwendung
+      des DRY-Prinzips.
+  correct:
+  - b
+  - c
+- number: 26
+  id: Q-20-04-15
+  type: K
+  points: 2
+  text: Sie können Aspekte Ihrer Softwarearchitektur mündlich und/oder schriftlich
+    kommunizieren. In welchem Zusammenhang stehen diese Möglichkeiten zueinander?
+  labels:
+  - Richtig
+  - Falsch
+  options:
+  - id: a
+    text: Mündliche Kommunikation sollte schriftliche Dokumentation ergänzen.
+  - id: b
+    text: Feedback zu Architekturentscheidungen sollte zur Sicherstellung der Nachverfolgbarkeit
+      grundsätzlich schriftlich erfolgen.
+  - id: c
+    text: Schriftliche Dokumentation sollte immer mündlicher Kommunikation vorausgehen.
+  - id: d
+    text: Architekt:innen sollten sich eine Variante (mündlich oder schriftlich) aussuchen
+      und während der gesamten Entwicklung dabei bleiben.
+  correct:
+    a: Richtig
+    b: Falsch
+    c: Falsch
+    d: Falsch
+- number: 27
+  id: Q-20-04-37
+  type: K
+  points: 2
+  text: Welche der folgenden Aussagen zu Notationen für Architektursichten sind richtig
+    und welche falsch?
+  labels:
+  - Richtig
+  - Falsch
+  options:
+  - id: a
+    text: Business Process Model & Notation (BPMN) sollte nur von Business-Analysten
+      und nicht zur Architekturdokumentation verwendet werden.
+  - id: b
+    text: UML-Verteilungsdiagramme sind die einzige Möglichkeit zur Dokumentation
+      des Mappings der Softwarekomponenten in Bezug auf die Infrastruktur.
+  - id: c
+    text: UML-Paketdiagramme können zum Festhalten der Bausteinsicht der Softwarearchitektur
+      verwendet werden.
+  - id: d
+    text: Solange die Notation (z. B. mithilfe einer Legende) erläutert wird, kann
+      eine beliebige Notation ausreichen, um Bausteinstrukturen und Zusammenarbeit
+      zu beschreiben.
+  correct:
+    a: Falsch
+    b: Falsch
+    c: Richtig
+    d: Richtig
+- number: 28
+  id: Q-20-04-13
+  type: P
+  points: 1
+  pick: 2
+  text: Welche Architektursichten haben die beste praktische Anwendung für die Entwicklung
+    von Softwarearchitekturen?
+  options:
+  - id: a
+    text: Pattern-Sicht.
+  - id: b
+    text: Beobachtersicht (Observer-View).
+  - id: c
+    text: Bausteinsicht (Komponentensicht).
+  - id: d
+    text: Verteilungssicht.
+  correct:
+  - c
+  - d
+- number: 29
+  id: Q-20-04-23
+  type: P
+  points: 1
+  pick: 2
+  text: In der Kontextsicht können Sie einen geschäftlichen Kontext (business context)
+    und einen technischen Kontext verwenden. Wählen Sie die am besten passenden Antworten
+    für den technischen Kontext aus.
+  options:
+  - id: a
+    text: Der technische Kontext enthält die physischen Übertragungskanäle zwischen
+      Ihrem System und der Umgebung.
+  - id: b
+    text: Der technische Kontext enthält die gesamte Infrastruktur, über die die Komponenten
+      Ihres Systems verteilt werden.
+  - id: c
+    text: Der technische Kontext sollte die Hardware-Preisliste oder die Preisgestaltung
+      von Cloud-Diensten enthalten.
+  - id: d
+    text: Der technische Kontext enthält Informationen zur gewählten Programmiersprache
+      sowie allen verwendeten Frameworks.
+  - id: e
+    text: Der technische Kontext enthält gegebenenfalls andere Elemente als der Geschäftskontext
+      (business context).
+  correct:
+  - a
+  - e
+- number: 30
+  id: Q-20-04-24
+  type: P
+  points: 1
+  pick: 2
+  text: Die Dokumentation der Softwarearchitektur sollte Beschreibungen der Querschnittskonzepte
+    enthalten. Wählen Sie die besten Gründe, warum die Dokumentation von Querschnittskonzepten
+    sinnvoll ist.
+  options:
+  - id: a
+    text: Querschnittskonzepte sollten sich auf die Fachdomäne konzentrieren und frei
+      von technischen Informationen sein.
+  - id: b
+    text: Aspekte oder Konzepte, die in mehreren Teilen Ihrer Softwarearchitektur
+      verwendet werden, sollten auf nicht redundante Weise beschrieben werden.
+  - id: c
+    text: Querschnittskonzepte können in weiteren Produkten innerhalb der gleichen
+      Organisation erneut verwendet werden.
+  - id: d
+    text: Querschnittskonzepte sollten von Spezialist:innen implementiert werden.
+      Daher ist eine separate Dokumentation hilfreich.
+  correct:
+  - b
+  - c
+- number: 31
+  id: Q-20-04-25
+  type: K
+  points: 2
+  text: Was sind Richtlinien für ein gutes Schnittstellen-Design? Kreuzen Sie an,
+    welche Aussagen richtig und welche falsch sind.
+  labels:
+  - richtig
+  - falsch
+  options:
+  - id: a
+    text: Die Verwendung der Schnittstellen sollte einfach zu erlernen sein.
+  - id: b
+    text: Es soll möglich sein, angemessen verständlichen Client-Code für diese Schnittstelle
+      zu schreiben.
+  - id: c
+    text: Eine Schnittstelle soll Zugriff auf eine umfassende Menge von Implementierungsdetails
+      ermöglichen.
+  - id: d
+    text: Schnittstellenspezifikationen sollten funktionale und nichtfunktionale Aspekte
+      enthalten.
+  - id: e
+    text: Lokale und entfernte (remote) Aufrufe einer Schnittstelle sollen sich in
+      allen Belangen identisch verhalten.
+  correct:
+    a: richtig
+    b: richtig
+    c: falsch
+    d: richtig
+    e: falsch
+- number: 32
+  id: Q-20-04-26
+  type: K
+  points: 2
+  text: 'Eine Definition lautet: "Softwarearchitektur ist die Summe aller während
+    der Entwicklung gefällten Entscheidungen". Kreuzen Sie an, welche Aussagen zu
+    Architektur-/Designentscheidungen richtig und welche falsch sind.'
+  labels:
+  - Richtig
+  - Falsch
+  options:
+  - id: a
+    text: Architektonische Entscheidungen können sich in der Struktur der Bausteine
+      oder Komponenten niederschlagen.
+  - id: b
+    text: Softwarearchitekt:innen sollten alle Entwurfsentscheidungen schriftlich
+      begründen.
+  - id: c
+    text: Architektonische Entscheidungen können untereinander Wechselwirkungen haben.
+  - id: d
+    text: Kompromisse zwischen zueinander in Konflikt stehenden Qualitätsanforderungen
+      sollten explizite Entscheidungen sein.
+  correct:
+    a: Richtig
+    b: Falsch
+    c: Richtig
+    d: Richtig
+- number: 33
+  id: Q-20-04-31
+  type: K
+  points: 2
+  text: Welche der folgenden Aussagen sind typische Gründe zur Einführung einer Architekturdokumentation
+    und welche nicht?
+  labels:
+  - typisch
+  - nicht typisch
+  options:
+  - id: a
+    text: Unterstützung des Onboardings neuer Entwickler:innen.
+  - id: b
+    text: Unterstützung der Testautomatisierung des Systems.
+  - id: c
+    text: Unterstützung der Arbeit von verteilten Teams.
+  - id: d
+    text: Unterstützung von späteren Verbesserungen des Systems.
+  - id: e
+    text: Einhaltung regulatorischer Vorgaben.
+  - id: f
+    text: Sicherstellung der gleichmäßigen Auslastung des Teams.
+  correct:
+    a: typisch
+    b: nicht typisch
+    c: typisch
+    d: typisch
+    e: typisch
+    f: nicht typisch
+- number: 34
+  id: Q-20-04-30
+  type: K
+  points: 2
+  text: Welche der folgenden Eigenschaftspaare stehen üblicherweise miteinander in
+    Konflikt und welche nicht?
+  labels:
+  - Konflikt
+  - Kein Konflikt
+  options:
+  - id: a
+    text: Verständlichkeit – Lesbarkeit
+  - id: b
+    text: Benutzerfreundlichkeit – Sicherheit
+  - id: c
+    text: Laufzeitkonfigurierbarkeit – Robustheit
+  - id: d
+    text: Sicherheit – Funktionale Korrektheit
+  correct:
+    a: Kein Konflikt
+    b: Konflikt
+    c: Konflikt
+    d: Kein Konflikt
+- number: 35
+  id: Q-20-04-27
+  type: A
+  points: 1
+  pick: 1
+  text: ISO 25010 enthält allgemeine Qualitätseigenschaften für Softwaresysteme. Wie
+    können Qualitätsanforderungen zu diesen Eigenschaften konkretisiert werden?
+  options:
+  - id: a
+    text: Durch Entwickeln von UI-Prototypen.
+  - id: b
+    text: Durch Definieren expliziter Schnittstellen.
+  - id: c
+    text: Durch Erstellen, Verfassen oder Diskutieren von Qualitätsszenarien.
+  - id: d
+    text: Durch Erstellen automatisierter Tests.
+  correct:
+  - c
+- number: 36
+  id: Q-20-04-28
+  type: P
+  points: 2
+  pick: 4
+  text: Welche der folgenden Punkte sind am besten geeignet, die qualitative Bewertung
+    einer Softwarearchitektur bzgl. der Erfüllung von Qualitätsanforderungen zu unterstützen?
+  options:
+  - id: a
+    text: Quantitative Abhängigkeitsanalyse.
+  - id: b
+    text: Architekturmodelle.
+  - id: c
+    text: Qualitätsszenarien.
+  - id: d
+    text: Teamgröße.
+  - id: e
+    text: Logdateien.
+  - id: f
+    text: Organigramm.
+  correct:
+  - a
+  - b
+  - c
+  - e
+- number: 37
+  id: Q-20-04-29
+  type: P
+  points: 1
+  pick: 2
+  text: Sie versuchen, Ihre Architektur qualitativ zu analysieren. Was sind die zutreffendsten
+    Anzeichen für architektonische Problembereiche?
+  options:
+  - id: a
+    text: Hohe Kopplung der Komponenten.
+  - id: b
+    text: Namen öffentlicher Methoden geben nicht deren Zweck wieder.
+  - id: c
+    text: Fehlende Kommentare.
+  - id: d
+    text: Häufung von Fehlern in bestimmten Bausteinen des Systems.
+  - id: e
+    text: Anzahl der Testfälle pro Komponente.
+  correct:
+  - a
+  - d
+- number: 38
+  id: Q-20-04-36
+  type: P
+  points: 1
+  pick: 3
+  text: Sie versuchen, ihre Architektur quantitativ zu untersuchen. Welche der folgenden
+    Größen können Sie für Ihre Softwarearchitektur zuverlässig messen? Wählen Sie
+    die am besten passenden Antworten.
+  options:
+  - id: a
+    text: Größe der Bausteine (z. B. Lines-of-Code).
+  - id: b
+    text: Änderungsrate des Quellcodes der Komponenten.
+  - id: c
+    text: Kohäsion der Architekturkomponenten.
+  - id: d
+    text: Sicherheitsstufe einer Komponente.
+  - id: e
+    text: Anzahl der Personen, die zu einer bestimmten Komponente beigetragen haben.
+  correct:
+  - a
+  - b
+  - e

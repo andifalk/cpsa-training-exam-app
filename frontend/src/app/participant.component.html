@@ -1,0 +1,37 @@
+<section class="hero">
+  <h1>Teilnehmeransicht</h1>
+  <p>Beantworte die aktuell freigeschaltete Frage. Nach Absenden ist deine Antwort für diese Runde gespeichert.</p>
+</section>
+
+<div class="card" *ngIf="!loading && !error && !state?.currentQuestion">Noch keine Frage freigeschaltet.</div>
+<div class="card" *ngIf="loading && !state">Teilnehmerstatus wird geladen.</div>
+
+<div class="card" *ngIf="q as question">
+  <span class="pill">Frage {{question.number}} · {{question.type}} · {{question.points}} Punkt(e)</span>
+  <h2>{{question.text}}</h2>
+  <p *ngIf="question.type==='P'" class="muted">Maximal {{question.pick}} Antworten auswählen.</p>
+
+  <ng-container *ngIf="question.type!=='K'">
+    <label class="option" *ngFor="let o of question.options" [ngClass]="{correct:isCorrect(question,o.id)}">
+      <input [type]="question.type==='A'?'radio':'checkbox'" name="answer" [checked]="!!selected[o.id]" (change)="toggle(question,o.id,$event)">
+      {{o.id}}) {{o.text}}
+    </label>
+  </ng-container>
+
+  <ng-container *ngIf="question.type==='K'">
+    <div class="option" *ngFor="let o of question.options" [ngClass]="{correct:isCorrect(question,o.id)}">
+      <strong>{{o.id}}) {{o.text}}</strong>
+      <div class="row">
+        <label *ngFor="let l of question.labels" [ngClass]="{correct:isCorrectLabel(question,o.id,l)}">
+          <input type="radio" name="k-{{o.id}}" [checked]="selected[o.id]===l" (change)="selected[o.id]=l">
+          {{l}}
+        </label>
+      </div>
+    </div>
+  </ng-container>
+
+  <button [disabled]="state?.answered || state?.phase!=='ANSWERING'" (click)="submit()">Antwort absenden</button>
+  <span class="muted" *ngIf="state?.answered"> Antwort wurde gespeichert.</span>
+</div>
+
+<p class="error" *ngIf="error">{{error}}</p>

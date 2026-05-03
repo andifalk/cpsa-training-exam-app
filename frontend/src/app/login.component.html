@@ -1,0 +1,30 @@
+<section class="hero">
+  <h1>Interaktive iSAQB CPSA-F Beispielprüfung</h1>
+  <p>Teilnehmer registrieren sich selbst. Der Trainer steuert Frage, Auswertung und Auflösung live.</p>
+</section>
+
+<section class="grid">
+  <div class="card">
+    <h2>Teilnehmer</h2>
+    <input placeholder="Benutzername" [(ngModel)]="u">
+    <br><br>
+    <input placeholder="Passwort" type="password" [(ngModel)]="p">
+    <br><br>
+    <div class="row">
+      <button type="button" [disabled]="busy" (click)="register()">Registrieren</button>
+      <button type="button" class="secondary" [disabled]="busy" (click)="login(false)">Einloggen</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Trainer</h2>
+    <p class="muted">Demo-Login: trainer / trainer123</p>
+    <input [(ngModel)]="au" placeholder="trainer">
+    <br><br>
+    <input [(ngModel)]="ap" type="password" placeholder="Passwort">
+    <br><br>
+    <button type="button" [disabled]="busy" (click)="login(true)">Trainer Login</button>
+  </div>
+</section>
+
+<p class="error" *ngIf="error">{{error}}</p>
